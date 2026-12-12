@@ -1,0 +1,31 @@
+company_code,company_name,fuel_grade,fuel_type,is_premium,min_density_kg_m3,max_density_kg_m3,reference_temp_c,measured_density_kg_m3,data_source,last_verification_date,notes
+bpcl,Bharat Petroleum (BPCL),Regular Petrol (MS),petrol,false,720.0,775.0,15.0,,BIS IS 2796:2017 BS-VI Published Specification,2026-01-15,Published refinery/retail spec range. Pump-level density must be measured on-site.
+bpcl,Bharat Petroleum (BPCL),Speed Petrol (Premium),petrol,true,720.0,775.0,15.0,,BIS IS 2796:2017 + BPCL Speed Additive Spec,2026-01-15,Contains deposit-control additives; density alone does not guarantee higher mileage.
+bpcl,Bharat Petroleum (BPCL),Regular Diesel (HSD),diesel,false,815.0,845.0,15.0,,BIS IS 1460:2017 BS-VI Published Specification,2026-01-15,Published BS-VI diesel density range at 15 C.
+bpcl,Bharat Petroleum (BPCL),Hi-Speed Diesel,diesel,true,815.0,845.0,15.0,,BIS IS 1460:2017 + BPCL Additive Spec,2026-01-15,Additized diesel; actual mileage depends on engine compatibility and driving conditions.
+bpcl,Bharat Petroleum (BPCL),CNG,cng,false,,,15.0,,PNGRB / BIS IS 15958 CNG Specification (Gaseous at STP; dispensed in kg),2026-01-15,CNG is dispensed by mass (kg). Density varies sharply with cylinder pressure and temperature.
+iocl,Indian Oil (IOCL),Regular Petrol (MS),petrol,false,720.0,775.0,15.0,,BIS IS 2796:2017 BS-VI Published Specification,2026-01-15,Published spec range at 15 C. Measured station value not recorded.
+iocl,Indian Oil (IOCL),XP95 (95 Octane),petrol,true,720.0,775.0,15.0,,BIS IS 2796:2017 + IOCL XP95 Spec,2026-01-15,Higher RON (95) helps high-compression engines resist knocking; density range matches BS-VI.
+iocl,Indian Oil (IOCL),XP100 (100 Octane),petrol,true,720.0,775.0,15.0,,IOCL XP100 High-Octane Specification,2026-01-15,Designed for performance engines requiring high octane; does not automatically increase mileage in standard engines.
+iocl,Indian Oil (IOCL),Regular Diesel (HSD),diesel,false,815.0,845.0,15.0,,BIS IS 1460:2017 BS-VI Published Specification,2026-01-15,Published BS-VI diesel density range at 15 C.
+iocl,Indian Oil (IOCL),XtraGreen Diesel,diesel,true,815.0,845.0,15.0,,BIS IS 1460:2017 + IOCL XtraGreen Additive Spec,2026-01-15,Additized low-emission diesel; measured pump density not recorded.
+iocl,Indian Oil (IOCL),CNG,cng,false,,,15.0,,PNGRB / BIS IS 15958 CNG Specification,2026-01-15,Dispensed in kg; gaseous density depends on pressure.
+iocl,Indian Oil (IOCL),Auto LPG,lpg,false,510.0,580.0,15.0,,BIS IS 14861 Auto LPG Specification (Liquid at 15 C),2026-01-15,Published Auto LPG liquid density range.
+hpcl,Hindustan Petroleum (HPCL),Regular Petrol (MS),petrol,false,720.0,775.0,15.0,,BIS IS 2796:2017 BS-VI Published Specification,2026-01-15,Published BS-VI spec range at 15 C.
+hpcl,Hindustan Petroleum (HPCL),poWer 95 / poWer Petrol,petrol,true,720.0,775.0,15.0,,BIS IS 2796:2017 + HPCL poWer Additive Spec,2026-01-15,Additized petrol; combustion efficiency depends on engine condition.
+hpcl,Hindustan Petroleum (HPCL),Regular Diesel (HSD),diesel,false,815.0,845.0,15.0,,BIS IS 1460:2017 BS-VI Published Specification,2026-01-15,Published BS-VI spec range at 15 C.
+hpcl,Hindustan Petroleum (HPCL),Turbojet Diesel,diesel,true,815.0,845.0,15.0,,BIS IS 1460:2017 + HPCL Turbojet Spec,2026-01-15,Additized diesel; measured pump density not recorded.
+hpcl,Hindustan Petroleum (HPCL),CNG,cng,false,,,15.0,,PNGRB / BIS IS 15958 CNG Specification,2026-01-15,Dispensed in kg.
+nayara,Nayara Energy,Regular Petrol (MS),petrol,false,720.0,775.0,15.0,,BIS IS 2796:2017 BS-VI Published Specification,2026-01-15,Refined to BS-VI standard; measured pump density not recorded.
+nayara,Nayara Energy,Premium Petrol,petrol,true,720.0,775.0,15.0,,BIS IS 2796:2017 Published Specification,2026-01-15,Measured density requires station hydrometer reading.
+nayara,Nayara Energy,Regular Diesel (HSD),diesel,false,815.0,845.0,15.0,,BIS IS 1460:2017 BS-VI Published Specification,2026-01-15,Published BS-VI diesel density range.
+nayara,Nayara Energy,Premium Diesel,diesel,true,815.0,845.0,15.0,,BIS IS 1460:2017 Published Specification,2026-01-15,Measured pump density not recorded.
+reliance,Reliance (Jio-bp),Regular Petrol (MS),petrol,false,720.0,775.0,15.0,,BIS IS 2796:2017 BS-VI Published Specification,2026-01-15,Published BS-VI spec range at 15 C.
+reliance,Reliance (Jio-bp),ACTIVE Technology Petrol,petrol,true,720.0,775.0,15.0,,BIS IS 2796:2017 + Jio-bp ACTIVE Spec,2026-01-15,Additized fuel; density alone does not determine mileage.
+reliance,Reliance (Jio-bp),Regular Diesel (HSD),diesel,false,815.0,845.0,15.0,,BIS IS 1460:2017 BS-VI Published Specification,2026-01-15,Published BS-VI spec range at 15 C.
+reliance,Reliance (Jio-bp),ACTIVE Technology Diesel,diesel,true,815.0,845.0,15.0,,BIS IS 1460:2017 + Jio-bp ACTIVE Spec,2026-01-15,Measured pump density not recorded.
+reliance,Reliance (Jio-bp),CNG,cng,false,,,15.0,,PNGRB / BIS IS 15958 CNG Specification,2026-01-15,Dispensed in kg.
+other,Other Fuel Stations,Regular Petrol (MS),petrol,false,720.0,775.0,15.0,,BIS IS 2796:2017 National Standard,2026-01-15,Generic station placeholder. Enter measured density if available.
+other,Other Fuel Stations,Regular Diesel (HSD),diesel,false,815.0,845.0,15.0,,BIS IS 1460:2017 National Standard,2026-01-15,Generic station placeholder. Enter measured density if available.
+other,Other Fuel Stations,CNG,cng,false,,,15.0,,PNGRB / BIS IS 15958 National Standard,2026-01-15,Generic CNG placeholder.
+other,Other Fuel Stations,Auto LPG,lpg,false,510.0,580.0,15.0,,BIS IS 14861 National Standard,2026-01-15,Generic Auto LPG placeholder.

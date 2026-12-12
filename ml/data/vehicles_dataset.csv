@@ -1,0 +1,46 @@
+category_code,subcategory,manufacturer,model_name,engine_variant,fuel_type,engine_capacity_cc,claimed_mileage,mileage_unit,tank_capacity,optimal_speed_kmh,max_safe_speed_kmh,kerb_weight_kg
+two_wheeler,Scooter,Honda,Activa 6G,109.51cc Smart eSP,petrol,110,48.0,km/l,5.3,42.0,75.0,106
+two_wheeler,Scooter,TVS,Jupiter 125,124.8cc ETFi,petrol,125,50.0,km/l,5.1,42.0,80.0,108
+two_wheeler,Scooter,Suzuki,Access 125,124cc SEP FI,petrol,125,47.0,km/l,5.0,42.0,80.0,103
+two_wheeler,Motorcycle,Royal Enfield,Classic 350,349cc J-Series FI,petrol,349,35.0,km/l,13.0,55.0,95.0,195
+two_wheeler,Sports Bike,Bajaj,Pulsar N160,164.82cc Oil Cooled,petrol,165,45.0,km/l,14.0,52.0,100.0,152
+two_wheeler,Motorcycle,Bajaj,Pulsar 150,149.5cc Twin Spark,petrol,150,47.5,km/l,15.0,50.0,95.0,148
+two_wheeler,Commuter Bike,Yamaha,FZ-S FI V4,149cc Blue Core,petrol,149,46.0,km/l,13.0,50.0,95.0,136
+two_wheeler,Commuter Bike,Hero,Splendor Plus,97.2cc XSens i3S,petrol,97,65.0,km/l,9.8,42.0,75.0,112
+two_wheeler,Commuter Bike,Honda,Shine 125,123.94cc eSP,petrol,124,55.0,km/l,10.5,45.0,85.0,113
+two_wheeler,Sports Bike,TVS,Apache RTR 160 4V,159.7cc Oil Cooled,petrol,160,44.0,km/l,12.0,55.0,105.0,145
+two_wheeler,Sports Bike,KTM,Duke 200,199.5cc Liquid Cooled,petrol,200,33.0,km/l,13.4,58.0,110.0,159
+two_wheeler,Sports Bike,Yamaha,R15 V4,155cc VVA Liquid Cooled,petrol,155,42.0,km/l,11.0,58.0,110.0,141
+three_wheeler,Passenger Auto Rickshaw,Bajaj,RE Compact Petrol,236.2cc Twin Spark,petrol,236,24.0,km/l,8.0,32.0,55.0,348
+three_wheeler,Passenger Auto Rickshaw,Bajaj,RE Compact CNG,236.2cc CNG,cng,236,33.0,km/kg,4.0,32.0,55.0,375
+three_wheeler,Passenger Auto Rickshaw,Bajaj,RE Compact LPG,236.2cc LPG,lpg,236,22.0,km/l,20.0,32.0,55.0,365
+three_wheeler,Passenger Auto Rickshaw,Piaggio,Ape City Plus CNG,230cc 4-Stroke CNG,cng,230,35.0,km/kg,4.5,32.0,55.0,390
+three_wheeler,Cargo Auto,Piaggio,Ape Xtra LDX Diesel,599cc DI Diesel,diesel,599,28.0,km/l,10.5,35.0,55.0,490
+three_wheeler,Commercial Three-Wheeler,TVS,King Deluxe Petrol,199.26cc 4-Stroke,petrol,199,25.0,km/l,8.5,32.0,55.0,345
+three_wheeler,Commercial Three-Wheeler,TVS,King Duramax CNG,225.8cc CNG,cng,226,34.0,km/kg,4.0,32.0,55.0,372
+three_wheeler,Cargo Auto,Mahindra,Alfa Load,597cc Diesel,diesel,597,29.0,km/l,10.5,35.0,55.0,510
+four_wheeler,Hatchback,Maruti Suzuki,Swift,1.2L Z12E Petrol,petrol,1197,22.5,km/l,37.0,62.0,110.0,925
+four_wheeler,Hatchback,Maruti Suzuki,Swift CNG,1.2L Z12E S-CNG,cng,1197,30.9,km/kg,9.5,60.0,105.0,1020
+four_wheeler,Hatchback,Hyundai,i20,1.2L Kappa Petrol,petrol,1197,19.5,km/l,37.0,62.0,110.0,1065
+four_wheeler,Hatchback,Maruti Suzuki,WagonR CNG,1.0L K10C S-CNG,cng,998,32.5,km/kg,9.5,58.0,100.0,910
+four_wheeler,Hatchback,Tata,Tiago,1.2L Revotron Petrol,petrol,1199,19.0,km/l,35.0,60.0,105.0,990
+four_wheeler,Sedan,Honda,City,1.5L i-VTEC Petrol,petrol,1498,17.8,km/l,40.0,68.0,120.0,1153
+four_wheeler,Sedan,Maruti Suzuki,Dzire,1.2L Z12E Petrol,petrol,1197,22.4,km/l,37.0,64.0,110.0,960
+four_wheeler,SUV,Tata,Nexon Petrol,1.2L Revotron Turbo,petrol,1199,17.1,km/l,44.0,65.0,115.0,1240
+four_wheeler,SUV,Tata,Nexon Diesel,1.5L Revotorq Diesel,diesel,1497,22.8,km/l,44.0,68.0,115.0,1315
+four_wheeler,SUV,Hyundai,Creta Petrol,1.5L MPi Petrol,petrol,1497,16.8,km/l,50.0,68.0,120.0,1285
+four_wheeler,SUV,Hyundai,Creta Diesel,1.5L CRDi Diesel,diesel,1493,21.4,km/l,50.0,70.0,120.0,1360
+four_wheeler,SUV,Kia,Seltos Petrol,1.5L Smartstream,petrol,1497,16.7,km/l,50.0,68.0,120.0,1290
+four_wheeler,SUV,Kia,Seltos Diesel,1.5L CRDi VGT,diesel,1493,20.7,km/l,50.0,70.0,120.0,1365
+four_wheeler,MPV,Toyota,Innova Crysta,2.4L 2GD-FTV Diesel,diesel,2393,14.2,km/l,55.0,70.0,115.0,1850
+four_wheeler,MPV,Toyota,Innova Hycross,2.0L TNGA Petrol,petrol,1987,16.1,km/l,52.0,68.0,115.0,1640
+four_wheeler,SUV,Mahindra,Scorpio-N,2.2L mHawk Diesel,diesel,2198,15.0,km/l,57.0,68.0,115.0,1920
+heavy_vehicle,Truck,Tata,LPT 1618,5.6L Cummins ISBe,diesel,5600,5.2,km/l,240.0,52.0,80.0,5800
+heavy_vehicle,Heavy Commercial Vehicle,Tata,Prima 5530.S,6.7L Cummins ISBe,diesel,6700,3.5,km/l,365.0,55.0,80.0,9100
+heavy_vehicle,Lorry,Ashok Leyland,1618 Tippers/Cargo,5.7L H-Series CRS,diesel,5660,5.0,km/l,220.0,50.0,80.0,5750
+heavy_vehicle,Bus,Ashok Leyland,Viking Bus,5.7L H-Series BS6,diesel,5660,4.5,km/l,225.0,55.0,80.0,7200
+heavy_vehicle,Truck,BharatBenz,1617R,3.9L 4D34i BS6,diesel,3907,5.8,km/l,215.0,52.0,80.0,5400
+heavy_vehicle,Heavy Commercial Vehicle,BharatBenz,3523R,7.2L OM 926 BS6,diesel,7200,3.8,km/l,330.0,54.0,80.0,8900
+heavy_vehicle,Truck,Eicher,Pro 2049,2.0L E366 CRS,diesel,1998,9.5,km/l,60.0,50.0,80.0,2550
+heavy_vehicle,Heavy Commercial Vehicle,Eicher,Pro 6028,5.1L VEDX5,diesel,5100,4.4,km/l,315.0,52.0,80.0,7800
+heavy_vehicle,Bus,Volvo,9400 B8R Coach,7.7L D8K BS6,diesel,7698,3.6,km/l,600.0,65.0,90.0,13200

@@ -1,0 +1,27 @@
+# Render.com Blueprint for FuelWise AI (Backend + Managed Postgres + Web Demo)
+services:
+  - type: web
+    name: fuelwise-ai-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: fuelwise-ai-db
+          property: connectionString
+      - key: GOOGLE_MAPS_API_KEY
+        sync: false
+      - key: FUEL_PRICE_API_KEY
+        sync: false
+
+databases:
+  - name: fuelwise-ai-db
+    plan: free

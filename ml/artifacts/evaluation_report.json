@@ -1,0 +1,141 @@
+{
+  "version": "1.0.0",
+  "trained_at": "2026-12-10T13:25:30.803576+00:00",
+  "data_disclaimer": "Models were trained and evaluated on 4,500 physics-grounded synthetic observations (80% train / 20% held-out test split, zero data leakage). Real-world accuracy improves per vehicle via verified consecutive full-tank mileage calibration.",
+  "components": [
+    {
+      "component": "mileage_predictor",
+      "selected_algorithm": "XGBRegressor",
+      "artifact_path": "mileage_predictor.joblib",
+      "features": [
+        "category_code",
+        "fuel_type",
+        "engine_capacity_cc",
+        "claimed_mileage",
+        "kerb_weight_kg",
+        "vehicle_age_years",
+        "odometer_km",
+        "health_score",
+        "maintenance_score",
+        "major_repairs",
+        "measured_density_kg_m3"
+      ],
+      "target": "target_condition_mileage",
+      "benchmarks": [
+        {
+          "algorithm": "RandomForestRegressor",
+          "mae": 0.6305,
+          "rmse": 0.9716,
+          "r2_score": 0.9959,
+          "train_samples": 3600,
+          "test_samples": 900
+        },
+        {
+          "algorithm": "GradientBoostingRegressor",
+          "mae": 0.5869,
+          "rmse": 0.9054,
+          "r2_score": 0.9964,
+          "train_samples": 3600,
+          "test_samples": 900
+        },
+        {
+          "algorithm": "XGBRegressor",
+          "mae": 0.5892,
+          "rmse": 0.9027,
+          "r2_score": 0.9965,
+          "train_samples": 3600,
+          "test_samples": 900
+        }
+      ]
+    },
+    {
+      "component": "speed_efficiency_predictor",
+      "selected_algorithm": "XGBRegressor",
+      "artifact_path": "speed_efficiency_predictor.joblib",
+      "features": [
+        "category_code",
+        "fuel_type",
+        "engine_capacity_cc",
+        "claimed_mileage",
+        "optimal_speed_kmh",
+        "kerb_weight_kg",
+        "health_score",
+        "speed_kmh",
+        "load_factor"
+      ],
+      "target": "target_speed_adjusted_mileage",
+      "benchmarks": [
+        {
+          "algorithm": "RandomForestRegressor",
+          "mae": 0.8063,
+          "rmse": 1.1999,
+          "r2_score": 0.992,
+          "train_samples": 3600,
+          "test_samples": 900
+        },
+        {
+          "algorithm": "GradientBoostingRegressor",
+          "mae": 0.8249,
+          "rmse": 1.2122,
+          "r2_score": 0.9918,
+          "train_samples": 3600,
+          "test_samples": 900
+        },
+        {
+          "algorithm": "XGBRegressor",
+          "mae": 0.7263,
+          "rmse": 1.076,
+          "r2_score": 0.9935,
+          "train_samples": 3600,
+          "test_samples": 900
+        }
+      ]
+    },
+    {
+      "component": "traffic_consumption_predictor",
+      "selected_algorithm": "XGBRegressor",
+      "artifact_path": "traffic_consumption_predictor.joblib",
+      "features": [
+        "category_code",
+        "fuel_type",
+        "engine_capacity_cc",
+        "claimed_mileage",
+        "optimal_speed_kmh",
+        "vehicle_age_years",
+        "health_score",
+        "speed_kmh",
+        "traffic_level",
+        "road_type",
+        "road_gradient",
+        "load_factor"
+      ],
+      "target": "target_effective_mileage",
+      "benchmarks": [
+        {
+          "algorithm": "RandomForestRegressor",
+          "mae": 1.6944,
+          "rmse": 2.4053,
+          "r2_score": 0.9489,
+          "train_samples": 3600,
+          "test_samples": 900
+        },
+        {
+          "algorithm": "GradientBoostingRegressor",
+          "mae": 0.9989,
+          "rmse": 1.4306,
+          "r2_score": 0.9819,
+          "train_samples": 3600,
+          "test_samples": 900
+        },
+        {
+          "algorithm": "XGBRegressor",
+          "mae": 0.8773,
+          "rmse": 1.2896,
+          "r2_score": 0.9853,
+          "train_samples": 3600,
+          "test_samples": 900
+        }
+      ]
+    }
+  ]
+}

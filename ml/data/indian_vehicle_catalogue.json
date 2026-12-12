@@ -1,0 +1,599 @@
+[
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Commuter Bike",
+    "manufacturer": "Hero",
+    "model_name": "Splendor Plus",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
+    "variants": [
+      {"variant_name": "Drum Self Alloy i3S", "fuel_type": "petrol", "engine_or_motor_capacity": "97.2 cc", "engine_capacity_cc": 97, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 9.8, "capacity_unit": "litres", "claimed_mileage": 65.0, "mileage_unit": "km/l", "optimal_speed_kmh": 42, "max_safe_speed_kmh": 75, "kerb_weight_kg": 112, "data_source": "Hero MotoCorp Official / ARAI", "verification_status": "verified"},
+      {"variant_name": "XTEC Disc", "fuel_type": "petrol", "engine_or_motor_capacity": "97.2 cc", "engine_capacity_cc": 97, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 9.8, "capacity_unit": "litres", "claimed_mileage": 65.0, "mileage_unit": "km/l", "optimal_speed_kmh": 42, "max_safe_speed_kmh": 75, "kerb_weight_kg": 112, "data_source": "Hero MotoCorp Official / ARAI", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Motorcycle",
+    "manufacturer": "Hero",
+    "model_name": "Xpulse 200 4V",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Standard ABS", "fuel_type": "petrol", "engine_or_motor_capacity": "199.6 cc", "engine_capacity_cc": 200, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 13.0, "capacity_unit": "litres", "claimed_mileage": 36.0, "mileage_unit": "km/l", "optimal_speed_kmh": 55, "max_safe_speed_kmh": 105, "kerb_weight_kg": 159, "data_source": "Hero MotoCorp Official Spec", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Scooter",
+    "manufacturer": "Honda",
+    "model_name": "Activa 6G",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
+    "variants": [
+      {"variant_name": "STD", "fuel_type": "petrol", "engine_or_motor_capacity": "109.51 cc", "engine_capacity_cc": 110, "transmission": "CVT Automatic", "tank_or_battery_capacity": 5.3, "capacity_unit": "litres", "claimed_mileage": 48.0, "mileage_unit": "km/l", "optimal_speed_kmh": 42, "max_safe_speed_kmh": 75, "kerb_weight_kg": 106, "data_source": "Honda 2Wheelers Official / ARAI", "verification_status": "verified"},
+      {"variant_name": "H-Smart", "fuel_type": "petrol", "engine_or_motor_capacity": "109.51 cc", "engine_capacity_cc": 110, "transmission": "CVT Automatic", "tank_or_battery_capacity": 5.3, "capacity_unit": "litres", "claimed_mileage": 48.0, "mileage_unit": "km/l", "optimal_speed_kmh": 42, "max_safe_speed_kmh": 75, "kerb_weight_kg": 105, "data_source": "Honda 2Wheelers Official / ARAI", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Commuter Bike",
+    "manufacturer": "Honda",
+    "model_name": "Shine 125",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Drum / Disc eSP", "fuel_type": "petrol", "engine_or_motor_capacity": "123.94 cc", "engine_capacity_cc": 124, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 10.5, "capacity_unit": "litres", "claimed_mileage": 55.0, "mileage_unit": "km/l", "optimal_speed_kmh": 45, "max_safe_speed_kmh": 85, "kerb_weight_kg": 113, "data_source": "Honda 2Wheelers Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Scooter",
+    "manufacturer": "TVS",
+    "model_name": "Jupiter 125",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Disc SmartXonnect", "fuel_type": "petrol", "engine_or_motor_capacity": "124.8 cc", "engine_capacity_cc": 125, "transmission": "CVT Automatic", "tank_or_battery_capacity": 5.1, "capacity_unit": "litres", "claimed_mileage": 50.0, "mileage_unit": "km/l", "optimal_speed_kmh": 42, "max_safe_speed_kmh": 80, "kerb_weight_kg": 108, "data_source": "TVS Motor Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Sports Bike",
+    "manufacturer": "TVS",
+    "model_name": "Apache RTR 160 4V",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Dual Channel ABS", "fuel_type": "petrol", "engine_or_motor_capacity": "159.7 cc", "engine_capacity_cc": 160, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 12.0, "capacity_unit": "litres", "claimed_mileage": 44.0, "mileage_unit": "km/l", "optimal_speed_kmh": 55, "max_safe_speed_kmh": 105, "kerb_weight_kg": 145, "data_source": "TVS Motor Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Electric Two-Wheeler",
+    "manufacturer": "TVS",
+    "model_name": "iQube Electric",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "S 3.4 kWh", "fuel_type": "ev", "engine_or_motor_capacity": "4.4 kW Hub Motor", "engine_capacity_cc": 110, "motor_power_kw": 4.4, "transmission": "Automatic", "tank_or_battery_capacity": 3.4, "capacity_unit": "kWh", "claimed_mileage": 29.4, "mileage_unit": "km/kWh", "optimal_speed_kmh": 40, "max_safe_speed_kmh": 78, "kerb_weight_kg": 118, "data_source": "TVS Motor Official (100 km real range / 3.4 kWh)", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Motorcycle",
+    "manufacturer": "Bajaj",
+    "model_name": "Pulsar 150",
+    "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Single Disc ABS", "fuel_type": "petrol", "engine_or_motor_capacity": "149.5 cc", "engine_capacity_cc": 150, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 15.0, "capacity_unit": "litres", "claimed_mileage": 47.5, "mileage_unit": "km/l", "optimal_speed_kmh": 50, "max_safe_speed_kmh": 95, "kerb_weight_kg": 148, "data_source": "Bajaj Auto Official", "verification_status": "verified"},
+      {"variant_name": "Twin Disc", "fuel_type": "petrol", "engine_or_motor_capacity": "149.5 cc", "engine_capacity_cc": 150, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 15.0, "capacity_unit": "litres", "claimed_mileage": 46.0, "mileage_unit": "km/l", "optimal_speed_kmh": 50, "max_safe_speed_kmh": 95, "kerb_weight_kg": 150, "data_source": "Bajaj Auto Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Sports Bike",
+    "manufacturer": "Bajaj",
+    "model_name": "Pulsar N160",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Dual Channel ABS", "fuel_type": "petrol", "engine_or_motor_capacity": "164.82 cc", "engine_capacity_cc": 165, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 14.0, "capacity_unit": "litres", "claimed_mileage": 45.0, "mileage_unit": "km/l", "optimal_speed_kmh": 52, "max_safe_speed_kmh": 100, "kerb_weight_kg": 152, "data_source": "Bajaj Auto Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Commuter Bike",
+    "manufacturer": "Yamaha",
+    "model_name": "FZ-S FI V4",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "DLX Traction Control", "fuel_type": "petrol", "engine_or_motor_capacity": "149 cc", "engine_capacity_cc": 149, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 13.0, "capacity_unit": "litres", "claimed_mileage": 46.0, "mileage_unit": "km/l", "optimal_speed_kmh": 50, "max_safe_speed_kmh": 95, "kerb_weight_kg": 136, "data_source": "India Yamaha Motor Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Sports Bike",
+    "manufacturer": "Yamaha",
+    "model_name": "R15 V4",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "M / Racing Blue", "fuel_type": "petrol", "engine_or_motor_capacity": "155 cc VVA", "engine_capacity_cc": 155, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 11.0, "capacity_unit": "litres", "claimed_mileage": 42.0, "mileage_unit": "km/l", "optimal_speed_kmh": 58, "max_safe_speed_kmh": 110, "kerb_weight_kg": 141, "data_source": "India Yamaha Motor Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Scooter",
+    "manufacturer": "Suzuki",
+    "model_name": "Access 125",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Ride Connect Disc", "fuel_type": "petrol", "engine_or_motor_capacity": "124 cc", "engine_capacity_cc": 124, "transmission": "CVT Automatic", "tank_or_battery_capacity": 5.0, "capacity_unit": "litres", "claimed_mileage": 47.0, "mileage_unit": "km/l", "optimal_speed_kmh": 42, "max_safe_speed_kmh": 80, "kerb_weight_kg": 103, "data_source": "Suzuki Motorcycle India", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Motorcycle",
+    "manufacturer": "Royal Enfield",
+    "model_name": "Classic 350",
+    "years": [2021, 2022, 2023, 2024, 2025, 2026],
+    "variants": [
+      {"variant_name": "Signals / Halcyon Dual ABS", "fuel_type": "petrol", "engine_or_motor_capacity": "349 cc J-Series", "engine_capacity_cc": 349, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 13.0, "capacity_unit": "litres", "claimed_mileage": 35.0, "mileage_unit": "km/l", "optimal_speed_kmh": 55, "max_safe_speed_kmh": 95, "kerb_weight_kg": 195, "data_source": "Royal Enfield Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Sports Bike",
+    "manufacturer": "KTM",
+    "model_name": "Duke 200",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "BS6 Dual ABS", "fuel_type": "petrol", "engine_or_motor_capacity": "199.5 cc", "engine_capacity_cc": 200, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 13.4, "capacity_unit": "litres", "claimed_mileage": 33.0, "mileage_unit": "km/l", "optimal_speed_kmh": 58, "max_safe_speed_kmh": 110, "kerb_weight_kg": 159, "data_source": "KTM India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Sports Bike",
+    "manufacturer": "Kawasaki",
+    "model_name": "Ninja 300",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "BS6 Parallel Twin", "fuel_type": "petrol", "engine_or_motor_capacity": "296 cc", "engine_capacity_cc": 296, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 17.0, "capacity_unit": "litres", "claimed_mileage": 26.0, "mileage_unit": "km/l", "optimal_speed_kmh": 65, "max_safe_speed_kmh": 120, "kerb_weight_kg": 179, "data_source": "India Kawasaki Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Electric Two-Wheeler",
+    "manufacturer": "Ather",
+    "model_name": "450X",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "3.7 kWh Pro", "fuel_type": "ev", "engine_or_motor_capacity": "6.4 kW PMSM", "engine_capacity_cc": 125, "motor_power_kw": 6.4, "transmission": "Single-Speed Belt", "tank_or_battery_capacity": 3.7, "capacity_unit": "kWh", "claimed_mileage": 29.7, "mileage_unit": "km/kWh", "optimal_speed_kmh": 42, "max_safe_speed_kmh": 90, "kerb_weight_kg": 111, "data_source": "Ather Energy Official (110 km TrueRange / 3.7 kWh)", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Electric Two-Wheeler",
+    "manufacturer": "Ola Electric",
+    "model_name": "S1 Pro",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Gen 2 4 kWh", "fuel_type": "ev", "engine_or_motor_capacity": "11 kW Peak", "engine_capacity_cc": 125, "motor_power_kw": 5.5, "transmission": "Direct Drive", "tank_or_battery_capacity": 4.0, "capacity_unit": "kWh", "claimed_mileage": 35.0, "mileage_unit": "km/kWh", "optimal_speed_kmh": 45, "max_safe_speed_kmh": 95, "kerb_weight_kg": 116, "data_source": "Ola Electric Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Electric Two-Wheeler",
+    "manufacturer": "Ampere",
+    "model_name": "Primus",
+    "years": [2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "3.0 kWh LFP", "fuel_type": "ev", "engine_or_motor_capacity": "4.0 kW Mid-Mount", "engine_capacity_cc": 110, "motor_power_kw": 4.0, "transmission": "Belt Drive", "tank_or_battery_capacity": 3.0, "capacity_unit": "kWh", "claimed_mileage": 35.6, "mileage_unit": "km/kWh", "optimal_speed_kmh": 38, "max_safe_speed_kmh": 77, "kerb_weight_kg": 130, "data_source": "Greaves Electric Mobility", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "two_wheeler",
+    "subcategory": "Electric Two-Wheeler",
+    "manufacturer": "Revolt",
+    "model_name": "RV400",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "BRZ / Premium 3.24 kWh", "fuel_type": "ev", "engine_or_motor_capacity": "3.0 kW Mid-Drive", "engine_capacity_cc": 110, "motor_power_kw": 3.0, "transmission": "Belt Drive", "tank_or_battery_capacity": 3.24, "capacity_unit": "kWh", "claimed_mileage": 37.0, "mileage_unit": "km/kWh", "optimal_speed_kmh": 45, "max_safe_speed_kmh": 85, "kerb_weight_kg": 108, "data_source": "Revolt Motors Official", "verification_status": "verified"}
+    ]
+  },
+
+  {
+    "category_code": "three_wheeler",
+    "subcategory": "Passenger Auto",
+    "manufacturer": "Bajaj",
+    "model_name": "RE Compact",
+    "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Petrol 4S", "fuel_type": "petrol", "engine_or_motor_capacity": "236.2 cc", "engine_capacity_cc": 236, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 8.0, "capacity_unit": "litres", "claimed_mileage": 24.0, "mileage_unit": "km/l", "optimal_speed_kmh": 32, "max_safe_speed_kmh": 55, "kerb_weight_kg": 348, "data_source": "Bajaj Commercial Official", "verification_status": "verified"},
+      {"variant_name": "CNG BS6", "fuel_type": "cng", "engine_or_motor_capacity": "236.2 cc", "engine_capacity_cc": 236, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 4.0, "capacity_unit": "kg", "claimed_mileage": 33.0, "mileage_unit": "km/kg", "optimal_speed_kmh": 32, "max_safe_speed_kmh": 55, "kerb_weight_kg": 375, "data_source": "Bajaj Commercial Official", "verification_status": "verified"},
+      {"variant_name": "LPG BS6", "fuel_type": "lpg", "engine_or_motor_capacity": "236.2 cc", "engine_capacity_cc": 236, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 20.0, "capacity_unit": "litres", "claimed_mileage": 22.0, "mileage_unit": "km/l", "optimal_speed_kmh": 32, "max_safe_speed_kmh": 55, "kerb_weight_kg": 365, "data_source": "Bajaj Commercial Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "three_wheeler",
+    "subcategory": "Cargo Auto",
+    "manufacturer": "Piaggio",
+    "model_name": "Ape Xtra LDX",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "BS6 Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "599 cc", "engine_capacity_cc": 599, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 10.5, "capacity_unit": "litres", "claimed_mileage": 28.0, "mileage_unit": "km/l", "optimal_speed_kmh": 35, "max_safe_speed_kmh": 55, "kerb_weight_kg": 490, "data_source": "Piaggio Vehicles India", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "three_wheeler",
+    "subcategory": "Passenger Auto",
+    "manufacturer": "TVS",
+    "model_name": "King Duramax",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "CNG 225 LC", "fuel_type": "cng", "engine_or_motor_capacity": "225.8 cc", "engine_capacity_cc": 226, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 4.0, "capacity_unit": "kg", "claimed_mileage": 34.0, "mileage_unit": "km/kg", "optimal_speed_kmh": 32, "max_safe_speed_kmh": 55, "kerb_weight_kg": 372, "data_source": "TVS Motor Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "three_wheeler",
+    "subcategory": "Electric Three-Wheeler",
+    "manufacturer": "Mahindra",
+    "model_name": "Treo",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "SFT 7.37 kWh", "fuel_type": "ev", "engine_or_motor_capacity": "8.0 kW IP65", "engine_capacity_cc": 200, "motor_power_kw": 8.0, "transmission": "Direct Drive", "tank_or_battery_capacity": 7.37, "capacity_unit": "kWh", "claimed_mileage": 17.6, "mileage_unit": "km/kWh", "optimal_speed_kmh": 30, "max_safe_speed_kmh": 55, "kerb_weight_kg": 377, "data_source": "Mahindra Last Mile Mobility", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "three_wheeler",
+    "subcategory": "Cargo Auto",
+    "manufacturer": "Atul Auto",
+    "model_name": "Gem Cargo",
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "variants": [
+      {"variant_name": "Diesel XL", "fuel_type": "diesel", "engine_or_motor_capacity": "597 cc", "engine_capacity_cc": 597, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 10.5, "capacity_unit": "litres", "claimed_mileage": 27.0, "mileage_unit": "km/l", "optimal_speed_kmh": 32, "max_safe_speed_kmh": 55, "kerb_weight_kg": 485, "data_source": "Atul Auto Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "three_wheeler",
+    "subcategory": "Electric Three-Wheeler",
+    "manufacturer": "Euler Motors",
+    "model_name": "HiLoad EV",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "XR 13 kWh", "fuel_type": "ev", "engine_or_motor_capacity": "10.96 kW AC", "engine_capacity_cc": 300, "motor_power_kw": 10.96, "transmission": "Single-Speed", "tank_or_battery_capacity": 13.0, "capacity_unit": "kWh", "claimed_mileage": 11.5, "mileage_unit": "km/kWh", "optimal_speed_kmh": 32, "max_safe_speed_kmh": 45, "kerb_weight_kg": 680, "data_source": "Euler Motors Official", "verification_status": "verified"}
+    ]
+  },
+
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Hatchback",
+    "manufacturer": "Maruti Suzuki",
+    "model_name": "Swift",
+    "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+    "variants": [
+      {"variant_name": "VXi / ZXi MT", "fuel_type": "petrol", "engine_or_motor_capacity": "1197 cc Z12E", "engine_capacity_cc": 1197, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 37.0, "capacity_unit": "litres", "claimed_mileage": 24.8, "mileage_unit": "km/l", "optimal_speed_kmh": 62, "max_safe_speed_kmh": 110, "kerb_weight_kg": 925, "data_source": "Maruti Suzuki Official / ARAI", "verification_status": "verified"},
+      {"variant_name": "ZXi AMT", "fuel_type": "petrol", "engine_or_motor_capacity": "1197 cc Z12E", "engine_capacity_cc": 1197, "transmission": "5-Speed AMT", "tank_or_battery_capacity": 37.0, "capacity_unit": "litres", "claimed_mileage": 25.7, "mileage_unit": "km/l", "optimal_speed_kmh": 62, "max_safe_speed_kmh": 110, "kerb_weight_kg": 935, "data_source": "Maruti Suzuki Official / ARAI", "verification_status": "verified"},
+      {"variant_name": "S-CNG VXi", "fuel_type": "cng", "engine_or_motor_capacity": "1197 cc S-CNG", "engine_capacity_cc": 1197, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 9.5, "capacity_unit": "kg", "claimed_mileage": 32.8, "mileage_unit": "km/kg", "optimal_speed_kmh": 60, "max_safe_speed_kmh": 105, "kerb_weight_kg": 1020, "data_source": "Maruti Suzuki Official / ARAI", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Hatchback",
+    "manufacturer": "Hyundai",
+    "model_name": "i20",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Sportz 1.2 Kappa MT", "fuel_type": "petrol", "engine_or_motor_capacity": "1197 cc Kappa", "engine_capacity_cc": 1197, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 37.0, "capacity_unit": "litres", "claimed_mileage": 19.5, "mileage_unit": "km/l", "optimal_speed_kmh": 62, "max_safe_speed_kmh": 110, "kerb_weight_kg": 1065, "data_source": "Hyundai Motor India Official", "verification_status": "verified"},
+      {"variant_name": "Asta (O) IVT", "fuel_type": "petrol", "engine_or_motor_capacity": "1197 cc Kappa", "engine_capacity_cc": 1197, "transmission": "IVT Automatic", "tank_or_battery_capacity": 37.0, "capacity_unit": "litres", "claimed_mileage": 19.6, "mileage_unit": "km/l", "optimal_speed_kmh": 62, "max_safe_speed_kmh": 110, "kerb_weight_kg": 1090, "data_source": "Hyundai Motor India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Hyundai",
+    "model_name": "Creta",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
+    "variants": [
+      {"variant_name": "SX 1.5 MPi Petrol", "fuel_type": "petrol", "engine_or_motor_capacity": "1497 cc MPi", "engine_capacity_cc": 1497, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 50.0, "capacity_unit": "litres", "claimed_mileage": 17.4, "mileage_unit": "km/l", "optimal_speed_kmh": 68, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1285, "data_source": "Hyundai Motor India Official", "verification_status": "verified"},
+      {"variant_name": "SX(O) 1.5 CRDi Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "1493 cc CRDi", "engine_capacity_cc": 1493, "transmission": "6-Speed AT", "tank_or_battery_capacity": 50.0, "capacity_unit": "litres", "claimed_mileage": 19.1, "mileage_unit": "km/l", "optimal_speed_kmh": 70, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1360, "data_source": "Hyundai Motor India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Tata",
+    "model_name": "Nexon",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Creative 1.2 Revotron Petrol", "fuel_type": "petrol", "engine_or_motor_capacity": "1199 cc Turbo", "engine_capacity_cc": 1199, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 44.0, "capacity_unit": "litres", "claimed_mileage": 17.4, "mileage_unit": "km/l", "optimal_speed_kmh": 65, "max_safe_speed_kmh": 115, "kerb_weight_kg": 1240, "data_source": "Tata Motors Official / ARAI", "verification_status": "verified"},
+      {"variant_name": "Fearless 1.5 Revotorq Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "1497 cc Diesel", "engine_capacity_cc": 1497, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 44.0, "capacity_unit": "litres", "claimed_mileage": 23.2, "mileage_unit": "km/l", "optimal_speed_kmh": 68, "max_safe_speed_kmh": 115, "kerb_weight_kg": 1315, "data_source": "Tata Motors Official / ARAI", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Electric Car",
+    "manufacturer": "Tata",
+    "model_name": "Nexon EV",
+    "years": [2022, 2023, 2024, 2025, 2026],
+    "variants": [
+      {"variant_name": "MR 30 kWh", "fuel_type": "ev", "engine_or_motor_capacity": "95 kW PMSM", "engine_capacity_cc": 1200, "motor_power_kw": 95.0, "transmission": "Single-Speed Automatic", "tank_or_battery_capacity": 30.0, "capacity_unit": "kWh", "claimed_mileage": 10.8, "mileage_unit": "km/kWh", "optimal_speed_kmh": 58, "max_safe_speed_kmh": 110, "kerb_weight_kg": 1400, "data_source": "Tata.ev Official / MIDC", "verification_status": "verified"},
+      {"variant_name": "LR 45 kWh", "fuel_type": "ev", "engine_or_motor_capacity": "106 kW PMSM", "engine_capacity_cc": 1200, "motor_power_kw": 106.0, "transmission": "Single-Speed Automatic", "tank_or_battery_capacity": 45.0, "capacity_unit": "kWh", "claimed_mileage": 10.9, "mileage_unit": "km/kWh", "optimal_speed_kmh": 60, "max_safe_speed_kmh": 115, "kerb_weight_kg": 1480, "data_source": "Tata.ev Official / MIDC", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Mahindra",
+    "model_name": "Scorpio-N",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Z8 2.2 mHawk Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "2198 cc mHawk", "engine_capacity_cc": 2198, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 57.0, "capacity_unit": "litres", "claimed_mileage": 15.0, "mileage_unit": "km/l", "optimal_speed_kmh": 68, "max_safe_speed_kmh": 115, "kerb_weight_kg": 1920, "data_source": "Mahindra Auto Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Mahindra",
+    "model_name": "Thar",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "LX 4WD 2.2 Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "2184 cc mHawk", "engine_capacity_cc": 2184, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 57.0, "capacity_unit": "litres", "claimed_mileage": 15.2, "mileage_unit": "km/l", "optimal_speed_kmh": 64, "max_safe_speed_kmh": 110, "kerb_weight_kg": 1785, "data_source": "Mahindra Auto Official", "verification_status": "verified"},
+      {"variant_name": "LX 2.0 mStallion Petrol AT", "fuel_type": "petrol", "engine_or_motor_capacity": "1997 cc Turbo", "engine_capacity_cc": 1997, "transmission": "6-Speed AT", "tank_or_battery_capacity": 57.0, "capacity_unit": "litres", "claimed_mileage": 11.5, "mileage_unit": "km/l", "optimal_speed_kmh": 64, "max_safe_speed_kmh": 110, "kerb_weight_kg": 1750, "data_source": "Mahindra Auto Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "MPV",
+    "manufacturer": "Toyota",
+    "model_name": "Innova Crysta",
+    "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "GX / VX 2.4 Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "2393 cc 2GD-FTV", "engine_capacity_cc": 2393, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 55.0, "capacity_unit": "litres", "claimed_mileage": 14.2, "mileage_unit": "km/l", "optimal_speed_kmh": 70, "max_safe_speed_kmh": 115, "kerb_weight_kg": 1850, "data_source": "Toyota Kirloskar Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Toyota",
+    "model_name": "Fortuner",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "4x2 2.8 Diesel AT", "fuel_type": "diesel", "engine_or_motor_capacity": "2755 cc 1GD-FTV", "engine_capacity_cc": 2755, "transmission": "6-Speed AT", "tank_or_battery_capacity": 80.0, "capacity_unit": "litres", "claimed_mileage": 10.3, "mileage_unit": "km/l", "optimal_speed_kmh": 72, "max_safe_speed_kmh": 120, "kerb_weight_kg": 2180, "data_source": "Toyota Kirloskar Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Sedan",
+    "manufacturer": "Honda",
+    "model_name": "City",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "VX 1.5 i-VTEC MT", "fuel_type": "petrol", "engine_or_motor_capacity": "1498 cc i-VTEC", "engine_capacity_cc": 1498, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 40.0, "capacity_unit": "litres", "claimed_mileage": 17.8, "mileage_unit": "km/l", "optimal_speed_kmh": 68, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1153, "data_source": "Honda Cars India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Kia",
+    "model_name": "Seltos",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "HTX 1.5 Petrol", "fuel_type": "petrol", "engine_or_motor_capacity": "1497 cc Smartstream", "engine_capacity_cc": 1497, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 50.0, "capacity_unit": "litres", "claimed_mileage": 17.0, "mileage_unit": "km/l", "optimal_speed_kmh": 68, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1290, "data_source": "Kia India Official", "verification_status": "verified"},
+      {"variant_name": "HTX 1.5 Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "1493 cc CRDi VGT", "engine_capacity_cc": 1493, "transmission": "6-Speed iMT / AT", "tank_or_battery_capacity": 50.0, "capacity_unit": "litres", "claimed_mileage": 20.7, "mileage_unit": "km/l", "optimal_speed_kmh": 70, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1365, "data_source": "Kia India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "MPV",
+    "manufacturer": "Renault",
+    "model_name": "Triber",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "RXZ 1.0 Energy Petrol", "fuel_type": "petrol", "engine_or_motor_capacity": "999 cc", "engine_capacity_cc": 999, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 40.0, "capacity_unit": "litres", "claimed_mileage": 20.0, "mileage_unit": "km/l", "optimal_speed_kmh": 60, "max_safe_speed_kmh": 105, "kerb_weight_kg": 947, "data_source": "Renault India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Nissan",
+    "model_name": "Magnite",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "XV 1.0 Turbo Petrol", "fuel_type": "petrol", "engine_or_motor_capacity": "999 cc Turbo", "engine_capacity_cc": 999, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 40.0, "capacity_unit": "litres", "claimed_mileage": 20.0, "mileage_unit": "km/l", "optimal_speed_kmh": 62, "max_safe_speed_kmh": 110, "kerb_weight_kg": 1014, "data_source": "Nissan India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Sedan",
+    "manufacturer": "Volkswagen",
+    "model_name": "Virtus",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Highline 1.0 TSI", "fuel_type": "petrol", "engine_or_motor_capacity": "999 cc TSI", "engine_capacity_cc": 999, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 45.0, "capacity_unit": "litres", "claimed_mileage": 19.4, "mileage_unit": "km/l", "optimal_speed_kmh": 68, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1170, "data_source": "Volkswagen India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Sedan",
+    "manufacturer": "Skoda",
+    "model_name": "Slavia",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Style 1.0 TSI", "fuel_type": "petrol", "engine_or_motor_capacity": "999 cc TSI", "engine_capacity_cc": 999, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 45.0, "capacity_unit": "litres", "claimed_mileage": 19.4, "mileage_unit": "km/l", "optimal_speed_kmh": 68, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1175, "data_source": "Skoda Auto India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Electric Car",
+    "manufacturer": "MG",
+    "model_name": "ZS EV",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Exclusive 50.3 kWh", "fuel_type": "ev", "engine_or_motor_capacity": "130 kW PMSM", "engine_capacity_cc": 1500, "motor_power_kw": 130.0, "transmission": "Single-Speed Automatic", "tank_or_battery_capacity": 50.3, "capacity_unit": "kWh", "claimed_mileage": 9.1, "mileage_unit": "km/kWh", "optimal_speed_kmh": 62, "max_safe_speed_kmh": 115, "kerb_weight_kg": 1610, "data_source": "MG Motor India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Jeep",
+    "model_name": "Compass",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Limited (O) 2.0 Multijet Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "1956 cc Multijet", "engine_capacity_cc": 1956, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 60.0, "capacity_unit": "litres", "claimed_mileage": 17.1, "mileage_unit": "km/l", "optimal_speed_kmh": 70, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1640, "data_source": "Jeep India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Hatchback",
+    "manufacturer": "Citroën",
+    "model_name": "C3",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Feel 1.2 PureTech", "fuel_type": "petrol", "engine_or_motor_capacity": "1198 cc", "engine_capacity_cc": 1198, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 30.0, "capacity_unit": "litres", "claimed_mileage": 19.3, "mileage_unit": "km/l", "optimal_speed_kmh": 62, "max_safe_speed_kmh": 110, "kerb_weight_kg": 965, "data_source": "Citroën India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Sedan",
+    "manufacturer": "BMW",
+    "model_name": "3 Series",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "330Li M Sport Petrol", "fuel_type": "petrol", "engine_or_motor_capacity": "1998 cc TwinPower", "engine_capacity_cc": 1998, "transmission": "8-Speed Steptronic AT", "tank_or_battery_capacity": 59.0, "capacity_unit": "litres", "claimed_mileage": 15.3, "mileage_unit": "km/l", "optimal_speed_kmh": 75, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1620, "data_source": "BMW India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Sedan",
+    "manufacturer": "Mercedes-Benz",
+    "model_name": "C-Class",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "C 200 Petrol", "fuel_type": "petrol", "engine_or_motor_capacity": "1496 cc Mild Hybrid", "engine_capacity_cc": 1496, "transmission": "9G-TRONIC AT", "tank_or_battery_capacity": 66.0, "capacity_unit": "litres", "claimed_mileage": 16.9, "mileage_unit": "km/l", "optimal_speed_kmh": 75, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1650, "data_source": "Mercedes-Benz India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "Sedan",
+    "manufacturer": "Audi",
+    "model_name": "A4",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "40 TFSI Technology", "fuel_type": "petrol", "engine_or_motor_capacity": "1984 cc TFSI", "engine_capacity_cc": 1984, "transmission": "7-Speed S-tronic", "tank_or_battery_capacity": 54.0, "capacity_unit": "litres", "claimed_mileage": 17.4, "mileage_unit": "km/l", "optimal_speed_kmh": 75, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1545, "data_source": "Audi India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "four_wheeler",
+    "subcategory": "SUV",
+    "manufacturer": "Volvo",
+    "model_name": "XC60",
+    "years": [2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "B5 Ultimate Mild-Hybrid", "fuel_type": "petrol", "engine_or_motor_capacity": "1969 cc", "engine_capacity_cc": 1969, "transmission": "8-Speed Geartronic", "tank_or_battery_capacity": 71.0, "capacity_unit": "litres", "claimed_mileage": 12.4, "mileage_unit": "km/l", "optimal_speed_kmh": 72, "max_safe_speed_kmh": 120, "kerb_weight_kg": 1910, "data_source": "Volvo Car India Official", "verification_status": "verified"}
+    ]
+  },
+
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Mini Truck",
+    "manufacturer": "Tata Motors",
+    "model_name": "Ace Gold",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "Diesel Plus", "fuel_type": "diesel", "engine_or_motor_capacity": "702 cc 2-Cyl", "engine_capacity_cc": 702, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 30.0, "capacity_unit": "litres", "claimed_mileage": 21.0, "mileage_unit": "km/l", "optimal_speed_kmh": 45, "max_safe_speed_kmh": 70, "kerb_weight_kg": 1150, "data_source": "Tata Motors CV Official", "verification_status": "verified"},
+      {"variant_name": "CNG Plus", "fuel_type": "cng", "engine_or_motor_capacity": "694 cc CNG", "engine_capacity_cc": 694, "transmission": "4-Speed Manual", "tank_or_battery_capacity": 17.0, "capacity_unit": "kg", "claimed_mileage": 24.0, "mileage_unit": "km/kg", "optimal_speed_kmh": 42, "max_safe_speed_kmh": 70, "kerb_weight_kg": 1210, "data_source": "Tata Motors CV Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Truck",
+    "manufacturer": "Tata Motors",
+    "model_name": "LPT 1618",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "5.6L Cummins BS6", "fuel_type": "diesel", "engine_or_motor_capacity": "5600 cc Cummins ISBe", "engine_capacity_cc": 5600, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 240.0, "capacity_unit": "litres", "claimed_mileage": 5.2, "mileage_unit": "km/l", "optimal_speed_kmh": 52, "max_safe_speed_kmh": 80, "kerb_weight_kg": 5800, "data_source": "Tata Motors CV Spec", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Pickup Vehicle",
+    "manufacturer": "Ashok Leyland",
+    "model_name": "Dost+",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "LE / LS 1.5L Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "1478 cc TDCR", "engine_capacity_cc": 1478, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 40.0, "capacity_unit": "litres", "claimed_mileage": 19.6, "mileage_unit": "km/l", "optimal_speed_kmh": 50, "max_safe_speed_kmh": 80, "kerb_weight_kg": 1350, "data_source": "Ashok Leyland Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Bus",
+    "manufacturer": "Ashok Leyland",
+    "model_name": "Viking Bus",
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "variants": [
+      {"variant_name": "H-Series BS6 Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "5660 cc CRS", "engine_capacity_cc": 5660, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 225.0, "capacity_unit": "litres", "claimed_mileage": 4.5, "mileage_unit": "km/l", "optimal_speed_kmh": 55, "max_safe_speed_kmh": 80, "kerb_weight_kg": 7200, "data_source": "Ashok Leyland Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Truck",
+    "manufacturer": "Eicher",
+    "model_name": "Pro 2049",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "2.0L E366 BS6", "fuel_type": "diesel", "engine_or_motor_capacity": "1998 cc", "engine_capacity_cc": 1998, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 60.0, "capacity_unit": "litres", "claimed_mileage": 9.5, "mileage_unit": "km/l", "optimal_speed_kmh": 50, "max_safe_speed_kmh": 80, "kerb_weight_kg": 2550, "data_source": "VE Commercial Vehicles / Eicher", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Truck",
+    "manufacturer": "BharatBenz",
+    "model_name": "1617R",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "3.9L 4D34i BS6", "fuel_type": "diesel", "engine_or_motor_capacity": "3907 cc", "engine_capacity_cc": 3907, "transmission": "6-Speed Manual", "tank_or_battery_capacity": 215.0, "capacity_unit": "litres", "claimed_mileage": 5.8, "mileage_unit": "km/l", "optimal_speed_kmh": 52, "max_safe_speed_kmh": 80, "kerb_weight_kg": 5400, "data_source": "Daimler India Commercial Vehicles", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Pickup Vehicle",
+    "manufacturer": "Mahindra",
+    "model_name": "Bolero Pik-Up",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "FB 1.7T 2.5L Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "2523 cc m2DiCR", "engine_capacity_cc": 2523, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 60.0, "capacity_unit": "litres", "claimed_mileage": 13.0, "mileage_unit": "km/l", "optimal_speed_kmh": 50, "max_safe_speed_kmh": 80, "kerb_weight_kg": 1820, "data_source": "Mahindra Commercial Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Commercial Van / Bus",
+    "manufacturer": "Force Motors",
+    "model_name": "Traveller 3350",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "2.6L FM CR Diesel", "fuel_type": "diesel", "engine_or_motor_capacity": "2596 cc", "engine_capacity_cc": 2596, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 70.0, "capacity_unit": "litres", "claimed_mileage": 11.5, "mileage_unit": "km/l", "optimal_speed_kmh": 55, "max_safe_speed_kmh": 80, "kerb_weight_kg": 2650, "data_source": "Force Motors Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Truck",
+    "manufacturer": "SML Isuzu",
+    "model_name": "Sartaj GS 5252",
+    "years": [2021, 2022, 2023, 2024],
+    "variants": [
+      {"variant_name": "3.5L SLT6 BS6", "fuel_type": "diesel", "engine_or_motor_capacity": "3455 cc", "engine_capacity_cc": 3455, "transmission": "5-Speed Manual", "tank_or_battery_capacity": 90.0, "capacity_unit": "litres", "claimed_mileage": 8.2, "mileage_unit": "km/l", "optimal_speed_kmh": 50, "max_safe_speed_kmh": 80, "kerb_weight_kg": 2900, "data_source": "SML Isuzu Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Bus",
+    "manufacturer": "Volvo",
+    "model_name": "9400 B8R Coach",
+    "years": [2020, 2021, 2022, 2023, 2024, 2025],
+    "variants": [
+      {"variant_name": "7.7L D8K BS6", "fuel_type": "diesel", "engine_or_motor_capacity": "7698 cc D8K", "engine_capacity_cc": 7698, "transmission": "I-Shift Automated", "tank_or_battery_capacity": 600.0, "capacity_unit": "litres", "claimed_mileage": 3.6, "mileage_unit": "km/l", "optimal_speed_kmh": 65, "max_safe_speed_kmh": 90, "kerb_weight_kg": 13200, "data_source": "Volvo Buses India Official", "verification_status": "verified"}
+    ]
+  },
+  {
+    "category_code": "heavy_vehicle",
+    "subcategory": "Bus",
+    "manufacturer": "Scania",
+    "model_name": "Metrolink HD",
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "variants": [
+      {"variant_name": "13L DC13 Opticruise", "fuel_type": "diesel", "engine_or_motor_capacity": "12740 cc", "engine_capacity_cc": 12740, "transmission": "8-Speed Opticruise", "tank_or_battery_capacity": 465.0, "capacity_unit": "litres", "claimed_mileage": 3.2, "mileage_unit": "km/l", "optimal_speed_kmh": 65, "max_safe_speed_kmh": 90, "kerb_weight_kg": 14500, "data_source": "Scania Commercial Vehicles", "verification_status": "verified"}
+    ]
+  }
+]
